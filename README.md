@@ -1,20 +1,3 @@
-✅ **Cascadeur 2026.3 supported** (2026-12-07) / **Cascadeur 2026.3 に対応しました**（2026-12-07）
-
-**Choose the file for your Cascadeur version / お使いの Cascadeur に合わせてファイルを選んでください**
-
-| Cascadeur | Python | File / ファイル |
-|---|---|---|
-| 2026.3 or later / 以降 | 3.14 | `CEG_Sender_v1.pyc` (this folder / このフォルダ) |
-| 2026.2 | 3.11 | `Cascadeur_2026.2/CEG_Sender_v1.pyc` |
-| 2026.1.3 or earlier / 以前 | 3.11 | `OldVersions/CEG_Sender_v1.pyc` |
-
-A `.pyc` only runs on the Python version it was built for. If Cascadeur shows `bad magic number`, use the file for your version.<br>
-`.pyc` はビルドした Python のバージョンでしか動きません。`bad magic number` と表示された場合は、お使いのバージョン用のファイルに入れ替えてください。<br>
-
-**Install location (2026.2 or later)**: `[Cascadeur installation folder]/resources/scripts/python/scripts/` — launch it from the **Scripts** menu.<br>
-**導入場所（2026.2 以降）**: `[Cascadeurインストールフォルダ]/resources/scripts/python/scripts/` — **Scripts** メニューから起動します。<br>
-2026.1.3 or earlier: `.../python/commands/` and the **Commands** menu. / 2026.1.3 以前は `.../python/commands/` に入れ、**Commands** メニューから起動します。<br>
-
 # TeamGadget Core Architecture
 **A universal real-time synchronization architecture for character animation across multiple DCC applications and game engines.**
 The TeamGadget Core Architecture is a lightweight synchronization framework designed for real-time communication between independent animation applications.
@@ -35,6 +18,21 @@ These four technologies form the foundation shared by every TeamGadget synchroni
 
 # English <br>
 # Cascadeur Entangle for GODOT (CEG) Beta Test<br>
+
+✅ **Cascadeur 2026.3 supported** (2026-12-07)
+
+**Choose the file for your Cascadeur version**
+
+| Cascadeur | Python | File |
+|---|---|---|
+| 2026.3 or later | 3.14 | `CEG_Sender_v1.pyc` (repository root) |
+| 2026.2 | 3.11 | `Cascadeur_2026.2/CEG_Sender_v1.pyc` |
+| 2026.1.3 or earlier | 3.11 | `OldVersions/CEG_Sender_v1.pyc` |
+
+A `.pyc` only runs on the Python version it was built for. If Cascadeur shows `bad magic number`, use the file for your version.<br>
+**Install location (2026.2 or later)**: `[Cascadeur installation folder]/resources/scripts/python/scripts/` — launch it from the **Scripts** menu.<br>
+For 2026.1.3 or earlier, use `.../python/commands/` and the **Commands** menu.
+
 CEG is a tool designed to support creators in their character animation production workflow<br>
 by enabling real-time synchronization between characters in Godot Engine and Cascadeur.<br>
 
@@ -146,6 +144,21 @@ This project is not affiliated with, endorsed by, sponsored by, or officially su
 
 # 日本語 <br>
 # Cascadeur Entangle for GODOT (CEG) βテスト<br>
+
+✅ **Cascadeur 2026.3 に対応しました**（2026-12-07）
+
+**お使いの Cascadeur に合わせてファイルを選んでください**
+
+| Cascadeur | Python | ファイル |
+|---|---|---|
+| 2026.3 以降 | 3.14 | `CEG_Sender_v1.pyc`（リポジトリ直下） |
+| 2026.2 | 3.11 | `Cascadeur_2026.2/CEG_Sender_v1.pyc` |
+| 2026.1.3 以前 | 3.11 | `OldVersions/CEG_Sender_v1.pyc` |
+
+`.pyc` はビルドした Python のバージョンでしか動きません。`bad magic number` と表示された場合は、お使いのバージョン用のファイルに入れ替えてください。<br>
+**導入場所（2026.2 以降）**: `[Cascadeurインストールフォルダ]/resources/scripts/python/scripts/` — **Scripts** メニューから起動します。<br>
+2026.1.3 以前は `.../python/commands/` に入れ、**Commands** メニューから起動します。
+
 CEGはGODOT上のキャラクターとCascadeur上のキャラクターをリアルタイム同期する事を手段とし<br>
 クリエイターのキャラクターアニメーション制作過程を支援する目的で作られたツールです。<br>
 
