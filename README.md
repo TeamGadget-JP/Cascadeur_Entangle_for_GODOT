@@ -1,21 +1,3 @@
-# TeamGadget Core Architecture
-**A universal real-time synchronization architecture for character animation across multiple DCC applications and game engines.**
-The TeamGadget Core Architecture is a lightweight synchronization framework designed for real-time communication between independent animation applications.
-Rather than relying on complex rig-specific solutions, TeamGadget focuses on four fundamental technologies that maximize performance, reliability, and interoperability while minimizing setup and runtime overhead.
-## Core Technologies<br>
-### Handshake Protocol<br>
-Automatic initialization and synchronization of character information before streaming begins.<br>
-### O(1) Runtime Cache<br>
-Constant-time bone lookup for high-performance real-time synchronization.<br>
-### Zero Calibration<br>
-Automatic normalization of local transforms to establish a common reference space between different applications.<br>
-### Smart Swizzle<br>
-Automatic correction of coordinate-system differences using rest-pose quaternion analysis, enabling rig-agnostic synchronization without manual axis configuration.<br>
-
----
-
-These four technologies form the foundation shared by every TeamGadget synchronization project, including CEU, CEB, CEG and future tools.
-
 # English <br>
 # Cascadeur Entangle for GODOT (CEG) Beta Test<br>
 
